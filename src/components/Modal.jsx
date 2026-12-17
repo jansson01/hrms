@@ -1,0 +1,1 @@
+export default function Modal({ title, onClose, children }) { return <div className="modal-backdrop" onClick={onClose}><section className="modal" onClick={e => e.stopPropagation()}><div className="modal-head"><h2>{title}</h2><button type="button" onClick={onClose}>×</button></div>{children}</section></div> }

@@ -1,0 +1,1 @@
+export function StatCard({ label, value, children }) { return <section className="stat-card"><div className="stat-top">{label}</div><strong className="stat-value">{value}</strong>{children}</section> }
